@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Arduino IDE build artifacts
+build/
+*.bin
+*.elf
+*.hex
+*.map
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Backups
+*.bak
+*.zip
